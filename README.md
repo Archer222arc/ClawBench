@@ -1,4 +1,4 @@
-# ClawBench Supplementary (Tasks & Tools)
+# ResiliBench Supplementary (Tasks & Tools)
 
 ## Real API
 
